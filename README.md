@@ -17,17 +17,15 @@ Open the [Power BI project](PowerBI/Telecom_Churn.pbip) in Power BI Desktop to e
 
 ### Churn Overview
 
-![Customer status distribution and existing-customer churn by tenure](docs/images/churn-overview.png)
+![Power BI Churn Overview page showing customer KPIs, status distribution, churn by contract and tenure, churn categories, and monthly charges](docs/images/churn-overview.png)
 
 The status donut shows how all 7,043 customers split across Stayed, Churned, and Joined. The tenure columns compare churn rates across four tenure bands. In the treemap, tile area represents the number of customers who left for each churn category. Competitor-related departures account for the largest tile. Horizontal bars compare churn rates and churned customers’ monthly charges by contract.
 
 ### Retention Priorities
 
-![Contract and tenure churn heatmap and top five first-year month-to-month churn reasons](docs/images/retention-priorities.png)
+![Power BI Retention Priorities page showing cohort KPIs, a contract and tenure heatmap, the top five churn reasons, and the proposed retention pilot](docs/images/retention-priorities.png)
 
 The heatmap shows the existing-customer churn rate for each combination of contract and tenure. Darker cells indicate higher rates. The five KPI cards and the top-five reasons chart focus on first-year month-to-month customers. Use the payment-method slicer to explore that segment.
-
-The figures above summarize selected report visuals using the included customer export. Open the Power BI project for the complete interactive pages.
 
 ## Dataset
 
@@ -41,7 +39,7 @@ The dataset represents a fictional California telecom provider. It was published
 | [sql/](sql/) | PostgreSQL setup, analysis views, and the Power BI source view |
 | [data/raw/](data/raw/) | Source customer snapshot, ZIP population lookup, and data dictionary |
 | [data/processed/](data/processed/) | Customer export used by Power BI |
-| [docs/images/](docs/images/) | Data-backed figures for the README |
+| [docs/images/](docs/images/) | Screenshots of both Power BI report pages |
 
 ## Findings
 
