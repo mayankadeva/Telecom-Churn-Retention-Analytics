@@ -104,10 +104,13 @@
       "valueAxis": [
         {
           "properties": {
+            "titleText": {
+              "expr": { "Literal": { "Value": "'Churned customers'" } }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },

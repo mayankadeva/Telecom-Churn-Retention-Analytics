@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "00000000000000000011",
+  "position": {
+    "x": 558,
+    "y": 330,
+    "z": 17000,
+    "width": 360,
+    "height": 245,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": { "SourceRef": { "Entity": "Customers" } },
+                  "Property": "customer_status"
+                }
+              },
+              "queryRef": "Customers.customer_status",
+              "nativeQueryRef": "Customer status",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": { "SourceRef": { "Entity": "Customers" } },
+                  "Property": "Total Customers"
+                }
+              },
+              "queryRef": "Customers.Total Customers",
+              "nativeQueryRef": "Customers"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "text": { "expr": { "Literal": { "Value": "'Customer status'" } } },
+            "fontColor": { "solid": { "color": { "expr": { "Literal": { "Value": "'#172C42'" } } } } },
+            "fontSize": { "expr": { "Literal": { "Value": "17D" } } }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "color": { "solid": { "color": { "expr": { "Literal": { "Value": "'#FFFCF6'" } } } } },
+            "transparency": { "expr": { "Literal": { "Value": "0D" } } }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": { "expr": { "Literal": { "Value": "true" } } },
+            "radius": { "expr": { "Literal": { "Value": "8D" } } },
+            "width": { "expr": { "Literal": { "Value": "1D" } } },
+            "color": { "solid": { "color": { "expr": { "Literal": { "Value": "'#E1D8C9'" } } } } }
+          }
+        }
+      ]
+    }
+  }
+}

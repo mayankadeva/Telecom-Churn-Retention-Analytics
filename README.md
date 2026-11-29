@@ -5,21 +5,29 @@
 ![Power Query](https://img.shields.io/badge/Power%20Query-287A65?style=flat-square)
 ![DAX](https://img.shields.io/badge/DAX-334155?style=flat-square)
 
-A PostgreSQL 16 and Power BI project that analyzes a Q2 2022 snapshot of **7,043 telecom customers**, identifies a high-churn segment, and proposes a measurable retention pilot.
+In Q2 2022, **68.0% of existing customers in their first year on a month-to-month plan churned**, compared with **28.4%** across all existing customers. This project uses PostgreSQL and Power BI to examine a snapshot of 7,043 telecom customers and identify 889 active customers in that segment for a retention pilot.
 
 **Pipeline:** Source CSVs → PostgreSQL staging and analysis views → customer-level CSV → Power Query → DAX and Power BI.
 
 **Skills demonstrated:** SQL (CTEs, window functions, and conditional aggregation), Power Query, DAX, cohort analysis, KPI design, and data visualization.
 
-## Dashboard previews
+## Explore the dashboard
+
+Open the [Power BI project](PowerBI/Telecom_Churn.pbip) in Power BI Desktop to explore both pages.
 
 ### Churn Overview
 
-![Churn Overview dashboard with customer KPIs and churn breakdowns](docs/images/churn-overview.png)
+![Customer status distribution and existing-customer churn by tenure](docs/images/churn-overview.png)
+
+The status donut shows how all 7,043 customers split across Stayed, Churned, and Joined. The tenure columns compare churn rates across four tenure bands. In the treemap, tile area represents the number of customers who left for each churn category. Competitor-related departures account for the largest tile. Horizontal bars compare churn rates and churned customers’ monthly charges by contract.
 
 ### Retention Priorities
 
-![Retention Priorities dashboard with cohort KPIs, churn reasons, and the proposed pilot](docs/images/retention-priorities.png)
+![Contract and tenure churn heatmap and top five first-year month-to-month churn reasons](docs/images/retention-priorities.png)
+
+The heatmap shows the existing-customer churn rate for each combination of contract and tenure. Darker cells indicate higher rates. The five KPI cards and the top-five reasons chart focus on first-year month-to-month customers. Use the payment-method slicer to explore that segment.
+
+The figures above summarize selected report visuals using the included customer export. Open the Power BI project for the complete interactive pages.
 
 ## Dataset
 
@@ -33,16 +41,7 @@ The dataset represents a fictional California telecom provider. It was published
 | [sql/](sql/) | PostgreSQL setup, analysis views, and the Power BI source view |
 | [data/raw/](data/raw/) | Source customer snapshot, ZIP population lookup, and data dictionary |
 | [data/processed/](data/processed/) | Customer export used by Power BI |
-| [docs/images/](docs/images/) | Power BI screenshots for the README |
-
-## Report pages
-
-| Page | Business question |
-| --- | --- |
-| Churn Overview | Where is churn concentrated, and what monthly charges are associated with churned customers? |
-| Retention Priorities | How does churn vary across contract and tenure combinations, and what can we learn from customers who left in their first year on a month-to-month plan? |
-
-The Retention Priorities page includes a payment-method slicer. The contract and tenure chart compares segments across the snapshot. The five KPI cards and churn-reasons chart focus on customers with 1–12 months of tenure and a month-to-month contract.
+| [docs/images/](docs/images/) | Data-backed figures for the README |
 
 ## Findings
 

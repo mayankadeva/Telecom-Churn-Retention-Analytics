@@ -10,7 +10,7 @@
     "tabOrder": 10000
   },
   "visual": {
-    "visualType": "barChart",
+    "visualType": "columnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -87,10 +87,13 @@
       "valueAxis": [
         {
           "properties": {
+            "titleText": {
+              "expr": { "Literal": { "Value": "'Existing-customer churn (%)'" } }
+            },
             "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
